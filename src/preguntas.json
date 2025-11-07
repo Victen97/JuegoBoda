@@ -1,0 +1,104 @@
+{
+  "preguntas": [
+    {
+      "id": 1,
+      "pregunta": "¿Quién es más probable que se quede dormido durante una película romántica?",
+      "opciones": [
+        "Él",
+        "Ella",
+        "Ambos"
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": 2,
+      "pregunta": "¿Quién es más probable que olvide el aniversario de la relación?",
+      "opciones": [
+        "Él",
+        "Ella",
+        "Ambos"
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": 3,
+      "pregunta": "¿Quién es más probable que gane en un videojuego?",
+      "opciones": [
+        "Él",
+        "Ella",
+        "Ambos"
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": 4,
+      "pregunta": "¿Quién es más probable que llore viendo una película triste?",
+      "opciones": [
+        "Él",
+        "Ella",
+        "Ambos"
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": 5,
+      "pregunta": "¿Quién es más probable que cocine algo romántico para el otro?",
+      "opciones": [
+        "Él",
+        "Ella",
+        "Ambos"
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": 6,
+      "pregunta": "¿Quién es más probable que llegue tarde a una cita?",
+      "opciones": [
+        "Él",
+        "Ella",
+        "Ambos"
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": 7,
+      "pregunta": "¿Quién es más probable que diga 'te amo' primero?",
+      "opciones": [
+        "Él",
+        "Ella",
+        "Ambos"
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": 8,
+      "pregunta": "¿Quién es más probable que planee las vacaciones perfectas?",
+      "opciones": [
+        "Él",
+        "Ella",
+        "Ambos"
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": 9,
+      "pregunta": "¿Quién es más probable que se levante primero los fines de semana?",
+      "opciones": [
+        "Él",
+        "Ella",
+        "Ambos"
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": 10,
+      "pregunta": "¿Quién es más probable que sorprenda al otro con un regalo inesperado?",
+      "opciones": [
+        "Él",
+        "Ella",
+        "Ambos"
+      ],
+      "respuestaCorrecta": 2
+    }
+  ]
+}
