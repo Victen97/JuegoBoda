@@ -7,7 +7,7 @@ Una aplicación web interactiva creada con React y Vite para que las parejas jue
 - **Juego para parejas**: Preguntas diseñadas específicamente para parejas
 - **Opciones simples**: Solo tres opciones por pregunta: "Él", "Ella", "Ambos"
 - **Navegación completa**: Puedes avanzar y retroceder entre preguntas
-- **Visor de preguntas**: Apartado especial para revisar todas las preguntas (disponible tras completar el juego)
+- **Análisis inteligente**: Visor que muestra solo respuestas relevantes (correctas e incorrectas)
 - **Progreso persistente**: Los resultados se guardan automáticamente en localStorage
 - **Interfaz responsive**: Funciona perfectamente en móviles y escritorio
 - **Diseño romántico**: Interfaz limpia y atractiva con emojis de pareja
@@ -53,12 +53,13 @@ src/
 
 ## 🎯 Cómo funciona
 
-1. **Pantalla de inicio**: Muestra bienvenida, resultados previos y opción para ver todas las preguntas
+1. **Pantalla de inicio**: Muestra bienvenida, resultados previos y opción para ver análisis de respuestas
 2. **Juego**: Presenta preguntas una por una con tres opciones: "Él", "Ella", "Ambos"
-3. **Progreso**: Barra visual que muestra el avance actual
-4. **Resultados**: Calcula y muestra el puntaje final con retroalimentación para parejas
-5. **Visor de preguntas**: Permite revisar todas las preguntas con sus respuestas correctas
-6. **Persistencia**: Guarda automáticamente los resultados para futuras visitas
+3. **Navegación**: Botones "Anterior" y "Siguiente" para navegar libremente
+4. **Progreso**: Barra visual que muestra el avance actual
+5. **Resultados**: Calcula y muestra el puntaje final con retroalimentación para parejas
+6. **Análisis inteligente**: Muestra solo respuestas correctas (si acertaste) o correctas + incorrectas (si fallaste)
+7. **Persistencia**: Guarda automáticamente los resultados para futuras visitas
 
 ## 🔧 Personalización
 
@@ -97,8 +98,8 @@ Los estilos principales están en `src/App.css`. Puedes personalizar:
 - ✅ Pantalla de inicio con bienvenida para parejas
 - ✅ Sistema de preguntas con opciones "Él", "Ella", "Ambos"
 - ✅ **Navegación bidireccional**: Botones "Anterior" y "Siguiente" durante el juego
-- ✅ **Visor de preguntas**: Ver todas las preguntas con respuestas correctas (tras completar)
-- ✅ Navegación entre preguntas
+- ✅ **Análisis inteligente**: Muestra solo respuestas relevantes con indicadores visuales
+- ✅ **Persistencia de respuestas**: Guarda y analiza las respuestas del usuario
 - ✅ Cálculo automático de puntaje
 - ✅ Integración con localStorage
 - ✅ Verificación de juego completado
@@ -118,10 +119,10 @@ npm run lint     # Ejecutar linter de código
 
 ## 🎨 Capturas de pantalla
 
-- **Pantalla de inicio**: Bienvenida, opción de continuar desde resultado anterior y botón para ver todas las preguntas
-- **Durante el juego**: Pregunta actual con opciones y barra de progreso
+- **Pantalla de inicio**: Bienvenida, opción de continuar desde resultado anterior y botón para ver análisis
+- **Durante el juego**: Pregunta actual con opciones y barra de progreso, navegación bidireccional
 - **Resultados**: Puntaje final con retroalimentación personalizada
-- **Visor de preguntas**: Lista completa de preguntas con respuestas correctas destacadas
+- **Análisis inteligente**: Lista de preguntas con respuestas correctas e incorrectas destacadas
 
 ## 📝 Próximas mejoras
 

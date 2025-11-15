@@ -2,100 +2,150 @@
   "preguntas": [
     {
       "id": 1,
-      "pregunta": "¿Quién es más probable que se quede dormido durante una película romántica?",
+      "pregunta": "¿Dónde se conocieron los novios?",
       "opciones": [
-        "Él",
-        "Ella",
-        "Ambos"
+        "En la universidad",
+        "En el trabajo",
+        "En el colegio"
       ],
-      "respuestaCorrecta": 0
+      "respuestaCorrecta": 2
     },
     {
       "id": 2,
-      "pregunta": "¿Quién es más probable que olvide el aniversario de la relación?",
+      "pregunta": "¿Cuántos años de relación tienen?",
       "opciones": [
-        "Él",
-        "Ella",
-        "Ambos"
+        "3 años",
+        "5 años",
+        "10 años"
       ],
-      "respuestaCorrecta": 0
+      "respuestaCorrecta": 2
     },
     {
       "id": 3,
-      "pregunta": "¿Quién es más probable que gane en un videojuego?",
+      "pregunta": "¿Quién es más probable que se quede dormido durante una película?",
       "opciones": [
-        "Él",
-        "Ella",
+        "El novio",
+        "La novia",
         "Ambos"
       ],
       "respuestaCorrecta": 0
     },
     {
       "id": 4,
-      "pregunta": "¿Quién es más probable que llore viendo una película triste?",
+      "pregunta": "¿Quién dijo 'te amo' primero en la relación?",
       "opciones": [
-        "Él",
-        "Ella",
-        "Ambos"
+        "El novio",
+        "La novia",
+        "Lo dijeron al mismo tiempo"
       ],
-      "respuestaCorrecta": 1
+      "respuestaCorrecta": 0
     },
     {
       "id": 5,
-      "pregunta": "¿Quién es más probable que cocine algo romántico para el otro?",
+      "pregunta": "¿Quién es más puntual?",
       "opciones": [
-        "Él",
-        "Ella",
-        "Ambos"
+        "El novio",
+        "La novia",
+        "Ambos son puntuales"
       ],
       "respuestaCorrecta": 1
     },
     {
       "id": 6,
-      "pregunta": "¿Quién es más probable que llegue tarde a una cita?",
+      "pregunta": "¿Dónde fue la propuesta de matrimonio?",
       "opciones": [
-        "Él",
-        "Ella",
-        "Ambos"
+        "En un restaurante",
+        "En la casa",
+        "En la playa"
       ],
       "respuestaCorrecta": 1
     },
     {
       "id": 7,
-      "pregunta": "¿Quién es más probable que diga 'te amo' primero?",
+      "pregunta": "¿Quién es más desordenado?",
       "opciones": [
-        "Él",
-        "Ella",
+        "El novio",
+        "La novia",
         "Ambos"
       ],
       "respuestaCorrecta": 0
     },
     {
       "id": 8,
-      "pregunta": "¿Quién es más probable que planee las vacaciones perfectas?",
+      "pregunta": "¿Quién es más probable que llore viendo una película?",
       "opciones": [
-        "Él",
-        "Ella",
+        "La novia",
+        "El novio",
         "Ambos"
       ],
       "respuestaCorrecta": 1
     },
     {
       "id": 9,
-      "pregunta": "¿Quién es más probable que se levante primero los fines de semana?",
+      "pregunta": "¿Cuál es su actividad favorita de fin de semana?",
       "opciones": [
-        "Él",
-        "Ella",
-        "Ambos"
+        "Salir a caminar",
+        "Ver películas en casa",
+        "Visitar a los amigos"
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": 10,
+      "pregunta": "¿Quién es más probable que planee las vacaciones perfectas?",
+      "opciones": [
+        "El novio",
+        "La novia",
+        "Las planean juntos"
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": 11,
+      "pregunta": "¿Quién se enoja más fácil?",
+      "opciones": [
+        "El novio",
+        "La novia",
+        "Ninguno"
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": 12,
+      "pregunta": "¿Quién es más probable que olvide un aniversario?",
+      "opciones": [
+        "El novio",
+        "La novia",
+        "Ninguno, ambos recuerdan"
       ],
       "respuestaCorrecta": 0
     },
     {
-      "id": 10,
-      "pregunta": "¿Quién es más probable que sorprenda al otro con un regalo inesperado?",
+      "id": 13,
+      "pregunta": "¿Cual es la comida favorita de el y ella?",
       "opciones": [
-        "Él",
-        "Ella",
+        "Pizza - Hamburguesa",
+        "Baleadas - Pollo chuco",
+        "Pupusa - Tacos"
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": 14,
+      "pregunta": "¿Quién se desvela más?",
+      "opciones": [
+        "El novio",
+        "La novia",
+        "Siempre empatan"
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": 15,
+      "pregunta": "¿Qué mascota les gustaría tener juntos?",
+      "opciones": [
+        "Un perro",
+        "Un gato",
         "Ambos"
       ],
       "respuestaCorrecta": 2
